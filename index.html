@@ -269,6 +269,33 @@ article.seo .ej .ojo{font-family:'IBM Plex Mono',monospace;font-size:.72rem;font
 .buy-card .fine{margin-top:.9rem;font-size:.84rem;color:var(--ink-3)}
 .buy-card .stamp{position:absolute;top:-1.8rem;right:1.1rem;background:rgba(253,250,241,.65);z-index:2}
 
+/* ---------- pago con USDT / USDC (Oportunidad #5) ---------- */
+.crypto-pay{margin-top:1.2rem;border-top:4px double var(--ink);padding-top:1.1rem}
+.crypto-pay h3{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:1.25rem}
+.crypto-pay h3 em{font-style:italic;color:var(--rojo)}
+.crypto-pay .sub{margin-top:.4rem;font-size:.95rem;color:var(--ink-2)}
+.crypto-addr{margin-top:.9rem;display:grid;gap:.55rem}
+.crypto-addr .row{display:flex;align-items:center;gap:.6rem}
+.crypto-addr .tag{font-family:'IBM Plex Mono',monospace;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--verde);background:var(--verde-bg);padding:.22rem .5rem;border-radius:3px;white-space:nowrap}
+.crypto-addr code{font-family:'IBM Plex Mono',monospace;font-size:.82rem;word-break:break-all;color:var(--ink)}
+.crypto-addr .copy{flex:none;background:transparent;border:1.5px solid var(--ink);border-radius:var(--radius);padding:.3rem .7rem;font-size:.82rem;font-weight:700;cursor:pointer;color:var(--ink)}
+.crypto-addr .copy:hover{background:var(--paper-3)}
+.crypto-addr .copy.done{border-color:var(--verde);color:var(--verde)}
+.crypto-steps{margin-top:.9rem;font-size:.92rem;color:var(--ink-2);padding-left:1.15rem;display:grid;gap:.3rem}
+.crypto-verify{margin-top:.9rem;display:flex;gap:.6rem}
+.crypto-verify input{flex:1;min-width:0;font-family:'IBM Plex Mono',monospace;font-size:.85rem;padding:.7rem .8rem;border:1.5px solid var(--ink-3);border-radius:var(--radius);background:var(--paper)}
+.crypto-verify input:focus{outline:3px solid rgba(28,107,60,.45);outline-offset:2px;border-color:var(--verde)}
+.crypto-verify .btn{width:auto;margin-top:0;flex:none}
+.crypto-status{margin-top:.7rem;font-size:.92rem;min-height:1.3em}
+.crypto-status.ok{color:var(--verde);font-weight:700}
+.crypto-status.err{color:var(--rojo-osc)}
+.crypto-status.busy{color:var(--ink-2)}
+.crypto-dl{margin-top:.9rem;border:1.5px solid var(--verde);background:var(--verde-bg);border-radius:var(--radius);padding:1rem 1.1rem}
+.crypto-dl b{color:var(--verde)}
+.crypto-dl p{margin-top:.3rem;font-size:.93rem;color:var(--ink-2)}
+.crypto-dl .btn{margin-top:.8rem}
+.crypto-dl .btn + .btn{margin-top:.6rem}
+
 /* ---------- FAQ: índice de preguntas ---------- */
 .faq-list{margin-top:1.6rem;border-top:1.5px solid var(--ink)}
 details{border-bottom:1px solid var(--rule-2);padding:1.05rem 0}
@@ -661,7 +688,7 @@ footer a{color:var(--oro)}
           </ul>
         </div>
         <div class="buy-card reveal">
-          <span class="stamp" id="stamp" role="note">La tienda abre<br>esta semana</span>
+          <span class="stamp" id="stamp" role="note">Ya podés pagar<br>con USDT / USDC</span>
           <div class="folio">
             <div class="folio-in">
               <div class="folio-top"><span>Asiento de venta</span><span class="r">N.º 001</span></div>
@@ -676,10 +703,34 @@ footer a{color:var(--oro)}
               <button class="btn" id="buy-btn" type="button" disabled><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 13.5"/></svg>Comprar el kit</button>
               <a class="btn sec" id="notify-btn" href="mailto:costea.cr@proton.me?subject=Av%C3%ADsame%20cuando%20abra%20la%20tienda%20COSTEA&amp;body=Hola%20COSTEA%2C%20av%C3%ADsenme%20cuando%20abra%20la%20tienda%20para%20comprar%20el%20kit%20de%20costos%20(%2414.99).%20Gracias."><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Avísame cuando abra la tienda</a>
               <div class="notice" role="note">
-                <b>La tienda abre esta semana.</b>
-                Estamos activando el pago en línea. En cuanto abra, este botón te lleva directo a la compra por $14.99 pago único. Volvé en estos días: el kit ya está listo.
+                <b>El pago con tarjeta todavía no está disponible.</b>
+                Mientras se activa la tienda, el kit ya se puede pagar con USDT o USDC, abajo en esta misma tarjeta. En cuanto el pago se confirma en la red, los archivos se descargan al momento.
               </div>
-              <p class="fine">Al abrir la tienda, el pago será con tarjeta por medio de una plataforma de pago segura, y la entrega de los archivos es automática apenas se confirma el pago.</p>
+              <p class="fine">El pago con tarjeta será por medio de una plataforma de pago segura cuando abra la tienda. El pago con USDT/USDC va directo a la billetera de COSTEA y se verifica en la red pública, sin intermediarios.</p>
+              <div class="crypto-pay" id="pago-cripto">
+                <h3>O pagá con <em>USDT o USDC</em> — 15 USDT</h3>
+                <p class="sub">Mismo precio, pago único. Mandás exactamente <b>15 USDT</b> (red TRON) o <b>15 USDC</b> (red Solana) a la dirección que corresponda y después pegás el hash de la transacción para verificarlo.</p>
+                <div class="crypto-addr">
+                  <div class="row"><span class="tag">USDT · TRON</span><code id="addr-tron">TRXgvC2ESDAE2QsAEbVNYPSKa4qX2mhUQs</code><button class="copy" type="button" data-copy="addr-tron">Copiar</button></div>
+                  <div class="row"><span class="tag">USDC · Solana</span><code id="addr-sol">9RVRGC3GJ6Kq1EN972x6RGKARSR77npDgcwhAVfBmhpV</code><button class="copy" type="button" data-copy="addr-sol">Copiar</button></div>
+                </div>
+                <ol class="crypto-steps">
+                  <li>Copiá la dirección de la red que vas a usar (TRON para USDT, Solana para USDC).</li>
+                  <li>Mandá exactamente 15 USDT o 15 USDC desde tu billetera o exchange.</li>
+                  <li>Pegá abajo el hash (TRON) o la firma (Solana) de la transacción y tocá «Verificar pago».</li>
+                </ol>
+                <div class="crypto-verify">
+                  <input id="tx-hash" type="text" placeholder="Hash de la transacción" autocomplete="off" spellcheck="false" aria-label="Hash de la transacción">
+                  <button class="btn" id="verify-btn" type="button">Verificar pago</button>
+                </div>
+                <p class="crypto-status" id="crypto-status" role="status"></p>
+                <div class="crypto-dl" id="crypto-dl" hidden>
+                  <b>✓ Pago confirmado: 15 USDT/USDC recibidos.</b>
+                  <p>El kit es tuyo. Descargá los dos archivos ahora:</p>
+                  <a class="btn" href="kit-costos-sodas.xlsx" download>Descargar la plantilla Excel</a>
+                  <a class="btn sec" href="guia-precios.pdf" download>Descargar la guía PDF</a>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -704,6 +755,10 @@ footer a{color:var(--oro)}
         <details>
           <summary>¿Cómo recibo el kit después de pagar?</summary>
           <p>La entrega es inmediata y automática apenas se confirma el pago: descargás la plantilla de Excel y la guía en PDF en el momento, sin esperas ni envíos manuales.</p>
+        </details>
+        <details>
+          <summary>¿Puedo pagar con USDT o USDC?</summary>
+          <p>Sí. Mientras se activa el pago con tarjeta, el kit se puede pagar con 15 USDT en la red TRON o 15 USDC en la red Solana, directo a la billetera de COSTEA. Pegás el hash de la transacción en la tarjeta de compra, se verifica en la red pública y los archivos se descargan al momento.</p>
         </details>
         <details>
           <summary>¿Necesito saber mucho de Excel?</summary>
@@ -797,6 +852,108 @@ const CHECKOUT_URL = ""; // ← URL de checkout de Lemon Squeezy (pendiente: ape
   }
   [costo, precio].forEach(function(el){ el.addEventListener('input', calcular); });
   calcular();
+
+  // --- Pago con USDT / USDC (Oportunidad #5): verificación en el cliente
+  //         contra la API pública de la red. Sin servidor, sin llaves.
+  //         La descarga se revela solo si la red confirma 15 USDT/USDC
+  //         a la dirección de COSTEA. ---
+  var USDT_TRON = 'TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t';
+  var USDC_MINT = 'EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v';
+  var PRECIO_UNIDADES = 15000000; // 15 USDT/USDC, 6 decimales
+  var TRON_ADDR = 'TRXgvC2ESDAE2QsAEbVNYPSKa4qX2mhUQs';
+  var SOL_ADDR = '9RVRGC3GJ6Kq1EN972x6RGKARSR77npDgcwhAVfBmhpV';
+  var B58 = '123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz';
+  function tronHex20(addr){
+    var n = 0n;
+    for (var i = 0; i < addr.length; i++) n = n * 58n + BigInt(B58.indexOf(addr[i]));
+    var bytes = [];
+    while (n > 0n) { bytes.unshift(Number(n & 0xffn)); n >>= 8n; }
+    while (bytes.length < 25) bytes.unshift(0);
+    var hex = '';
+    for (var j = 1; j < 21; j++) hex += ('0' + bytes[j].toString(16)).slice(-2);
+    return hex;
+  }
+  function verificarTronEventos(json){
+    var toHex = tronHex20(TRON_ADDR);
+    var evs = json.data || [];
+    for (var i = 0; i < evs.length; i++) {
+      var ev = evs[i];
+      if (ev.contract_address === USDT_TRON && ev.event_name === 'Transfer' && ev.result) {
+        var to = (ev.result.to || '').toLowerCase();
+        var value = parseInt(ev.result.value || '0', 10);
+        if (to === '0x' + toHex && value >= PRECIO_UNIDADES) return {ok: true, monto: value / 1e6};
+      }
+    }
+    return {ok: false};
+  }
+  function verificarSolanaTx(json){
+    var tx = json.result;
+    if (!tx) return {ok: false, motivo: 'No se encontró esa transacción en Solana.'};
+    if (tx.meta && tx.meta.err) return {ok: false, motivo: 'Esa transacción falló en la red.'};
+    var pre = (tx.meta && tx.meta.preTokenBalances) || [];
+    var post = (tx.meta && tx.meta.postTokenBalances) || [];
+    for (var i = 0; i < post.length; i++) {
+      var pb = post[i];
+      if (pb.mint === USDC_MINT && pb.owner === SOL_ADDR) {
+        var before = null;
+        for (var j = 0; j < pre.length; j++) if (pre[j].accountIndex === pb.accountIndex) before = pre[j];
+        var delta = BigInt(pb.uiTokenAmount.amount) - BigInt(before ? before.uiTokenAmount.amount : '0');
+        if (delta >= BigInt(PRECIO_UNIDADES)) return {ok: true, monto: Number(delta) / 1e6};
+      }
+    }
+    return {ok: false};
+  }
+  var txInput = document.getElementById('tx-hash'),
+      verifyBtn = document.getElementById('verify-btn'),
+      cryptoStatus = document.getElementById('crypto-status'),
+      cryptoDl = document.getElementById('crypto-dl');
+  function setStatus(msg, cls){ cryptoStatus.textContent = msg; cryptoStatus.className = 'crypto-status' + (cls ? ' ' + cls : ''); }
+  document.querySelectorAll('.copy').forEach(function(b){
+    b.addEventListener('click', function(){
+      var el = document.getElementById(b.getAttribute('data-copy'));
+      var done = function(){ b.textContent = 'Copiado ✓'; b.classList.add('done'); setTimeout(function(){ b.textContent = 'Copiar'; b.classList.remove('done'); }, 2000); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(el.textContent.trim()).then(done, function(){ fallbackCopy(el); done(); });
+      else { fallbackCopy(el); done(); }
+    });
+  });
+  function fallbackCopy(el){
+    var r = document.createRange(); r.selectNodeContents(el);
+    var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    try { document.execCommand('copy'); } catch (e) {}
+    s.removeAllRanges();
+  }
+  if (verifyBtn) verifyBtn.addEventListener('click', function(){
+    var hash = (txInput.value || '').trim();
+    if (!hash) { setStatus('Pegá primero el hash de la transacción.', 'err'); return; }
+    verifyBtn.disabled = true;
+    setStatus('Verificando en la red… puede tardar unos segundos.', 'busy');
+    // TRON: hash de 64 hex. Solana: firma en base58 (87-88 caracteres).
+    var esTron = /^[0-9a-fA-F]{64}$/.test(hash);
+    var p;
+    if (esTron) {
+      p = fetch('https://api.trongrid.io/v1/transactions/' + hash + '/events')
+        .then(function(r){ if (!r.ok) throw new Error('TronGrid ' + r.status); return r.json(); })
+        .then(verificarTronEventos);
+    } else {
+      p = fetch('https://api.mainnet-beta.solana.com', {method: 'POST', headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({jsonrpc: '2.0', id: 1, method: 'getTransaction', params: [hash, {encoding: 'jsonParsed', maxSupportedTransactionVersion: 0}]})})
+        .then(function(r){ if (!r.ok) throw new Error('Solana RPC ' + r.status); return r.json(); })
+        .then(verificarSolanaTx);
+    }
+    p.then(function(res){
+      verifyBtn.disabled = false;
+      if (res.ok) {
+        setStatus('Pago confirmado: ' + res.monto + ' recibidos. ¡El kit es tuyo!', 'ok');
+        cryptoDl.hidden = false;
+        cryptoDl.scrollIntoView({behavior: reduced ? 'auto' : 'smooth', block: 'nearest'});
+      } else {
+        setStatus(res.motivo || 'No se encontró un pago de 15 USDT/USDC a COSTEA con ese hash. Revisá que el hash esté completo y que la transacción ya esté confirmada en la red, y probá de nuevo en un minuto.', 'err');
+      }
+    }).catch(function(err){
+      verifyBtn.disabled = false;
+      setStatus('No se pudo consultar la red (' + err.message + '). Probá de nuevo en un minuto.', 'err');
+    });
+  });
 
   // --- Revelado suave + sello de tinta: el contenido es visible por defecto;
   //         solo se anima si el navegador lo soporta y no hay movimiento reducido ---
