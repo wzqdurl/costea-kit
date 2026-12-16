@@ -2,47 +2,68 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://costea.pages.dev/</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://costea.pages.dev/guias/costear-un-casado</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://costea.pages.dev/guias/food-cost-porcentaje</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://costea.pages.dev/guias/punto-de-equilibrio</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://costea.pages.dev/guias/merma-costo-plato</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://costea.pages.dev/guias/olla-de-carne-costo-porcion</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://costea.pages.dev/guias/desayuno-tipico-costo-gallo-pinto</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://costea.pages.dev/guias/inventario-cuanto-vale-y-cuantos-platos-salen</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://costea.pages.dev/guias/ventas-y-gastos-gano-o-perdio</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://costea.pages.dev/guias/subir-precios-sin-perder-clientes</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://costea.pages.dev/guias/casado-con-pollo-costo-y-precio</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
