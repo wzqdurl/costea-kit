@@ -1,0 +1,19 @@
+# COSTEA — Kit de Costos y Precios para Sodas y Restaurantes
+
+> Plantilla de Excel (7 hojas, en español y en colones) + guía PDF para que sodas y restaurantes pequeños de Costa Rica calculen el costo real de cada plato, el precio sugerido por food cost, el punto de equilibrio, el inventario y el registro de ventas y gastos. Pago único. Hoy se puede comprar con 15 USDT (red TRON) o 15 USDC (red Solana); la descarga se libera al verificarse el pago en la red pública. El pago con tarjeta ($14.99) todavía no está activo.
+
+## Producto
+- [Kit de Costos y Precios](https://costea.pages.dev/#comprar): Excel + guía PDF, pago único de 15 USDT/USDC hoy; incluye calculadora de costo por plato con merma, precio sugerido con semáforo de food cost (28–35%), punto de equilibrio, inventario y ventas/gastos, con ejemplos de platos ticos (casado, olla de carne, desayuno típico).
+- [Hoja de costeo gratis](https://costea.pages.dev/hoja-de-costeo-gratis.xlsx): muestra descargable sin registro.
+
+## Guías gratuitas
+- [Cómo costear un casado en Costa Rica, paso a paso](https://costea.pages.dev/guias/costear-un-casado)
+- [Food cost: qué porcentaje es sano para una soda y cómo bajarlo](https://costea.pages.dev/guias/food-cost-porcentaje)
+- [Punto de equilibrio de una soda](https://costea.pages.dev/guias/punto-de-equilibrio)
+- [Merma: cuánto se pierde al cocinar y cómo contarla en el costo](https://costea.pages.dev/guias/merma-costo-plato)
+- [Olla de carne: cuánto cuesta la olla completa y cada porción](https://costea.pages.dev/guias/olla-de-carne-costo-porcion)
+- [Desayuno típico: cuánto cuesta el gallo pinto con huevo, queso y café](https://costea.pages.dev/guias/desayuno-tipico-costo-gallo-pinto)
+- [Inventario: cuánto vale lo guardado y cuántos platos salen](https://costea.pages.dev/guias/inventario-cuanto-vale-y-cuantos-platos-salen)
+- [Ventas y gastos: cómo saber si la soda ganó o perdió en el mes](https://costea.pages.dev/guias/ventas-y-gastos-gano-o-perdio)
+- [Cómo subir los precios sin perder clientes](https://costea.pages.dev/guias/subir-precios-sin-perder-clientes)
+- [Casado con pollo: cuánto cuesta y a cuánto venderlo](https://costea.pages.dev/guias/casado-con-pollo-costo-y-precio)
