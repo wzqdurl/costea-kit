@@ -5,6 +5,7 @@
 ## Producto
 - [Kit de Costos y Precios](https://costea.pages.dev/#comprar): Excel + guía PDF, pago único de 15 USDT/USDC hoy; incluye calculadora de costo por plato con merma, precio sugerido con semáforo de food cost (28–35%), punto de equilibrio, inventario y ventas/gastos, con ejemplos de platos ticos (casado, olla de carne, desayuno típico).
 - [Hoja de costeo gratis](https://costea.pages.dev/hoja-de-costeo-gratis.xlsx): muestra descargable sin registro.
+- [Pack de 30 plantillas para redes sociales de sodas y restaurantes](https://wzqdurl.github.io/pack-plantillas-sodas/): imágenes listas para publicar (menú del día, promos, historias y reseñas), pago único de 5 USDT/USDC hoy.
 
 ## Guías gratuitas
 - [Cómo costear un casado en Costa Rica, paso a paso](https://costea.pages.dev/guias/costear-un-casado)
